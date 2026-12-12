@@ -195,8 +195,8 @@ className="
         </section>
 
         {/* =========================
-            COACHING
-        ========================== */}
+            COACHING DISABLED TEMP
+        ========================== 
         <section className="relative mt-16 overflow-hidden text-white md:mt-24">
           <Image
             src="/images/badmminton-coaching-bw.png"
@@ -205,10 +205,8 @@ className="
             className="object-cover object-center"
           />
 
-          {/* Voile général */}
           <div className="absolute inset-0 bg-slate-950/35" />
 
-          {/* Assombri côté droit car texte à droite */}
           <div className="absolute inset-0 bg-gradient-to-l from-slate-950/90 via-slate-950/55 to-transparent" />
 
           <div
@@ -254,6 +252,7 @@ className="
             </div>
           </div>
         </section>
+      */}
 
         {/* =========================
             HORAIRES
