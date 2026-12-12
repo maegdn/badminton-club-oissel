@@ -69,10 +69,10 @@ export default function Bureau() {
           </div>
 
           <p className="mt-8 max-w-4xl mx-auto text-justify text-sm leading-7 text-slate-600 md:text-center">    Qui dit association dit conseil d’administration : le président d'honneur
-    et fondateur du club est François H, la présidente actuelle est Élise B, la
+    et fondateur du club est François H, la présidente actuelle est Élise P, la
     trésorière est Sandrine M, le secrétaire est Kevin L, les autres membres
     sont Adrien P (secrétaire adjoint), Pierrick P, Christophe N, Maryline D,
-    et Ghislaine M.
+    et Ghislaine M et Ethan F.
     <br />
     <br />
     Pour toutes questions concernant le club et son organisation, n’hésitez pas

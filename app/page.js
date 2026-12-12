@@ -121,7 +121,8 @@ export default function Home() {
           </div>
         </section>
 
-{/* COACHING */}
+{/* COACHING — TEMPORARILY DISABLED
+
 <section className="relative overflow-hidden text-white">
   <Image
     src="/images/badmminton-coaching-bw.png"
@@ -134,10 +135,8 @@ export default function Home() {
     "
   />
 
-  {/* Voile général */}
   <div className="absolute inset-0 bg-slate-950/35" />
 
-  {/* Dégradé sombre à DROITE */}
   <div
     className="
       absolute
@@ -165,7 +164,6 @@ export default function Home() {
       md:py-24
     "
   >
-    {/* TEXTE À DROITE */}
     <div className="w-full max-w-lg md:max-w-xl">
       <p className="text-[11px] font-bold tracking-[0.17em] text-orange-300 md:text-xs">
         UNE ENVIE DE PROGRESSER ?
@@ -193,6 +191,8 @@ export default function Home() {
     </div>
   </div>
 </section>
+
+*/}
 
         {/* CLUB SPIRIT */}
         <section className="relative overflow-hidden py-20 md:py-28">
